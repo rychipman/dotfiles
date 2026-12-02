@@ -1,31 +1,17 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "fireworks-work/accounts/fireworks/models/deepseek-v4p1-flash",
+  "model": "ai-gateway-misc/fw-glm-5.3-flash",
   "agents": {
     "build": {
-      "model": "fireworks-work/accounts/fireworks/models/deepseek-v4p1-flash"
+      "model": "ai-gateway-misc/fw-glm-5.3-flash"
     },
     "plan": {
-      "model": "fireworks-work/accounts/fireworks/models/glm-5p3-flash"
+      "model": "ai-gateway-misc/fw-glm-5.3-flash"
     }
   },
   "experimental": {
     "policies": [
       { "action": "provider.use", "resource": "opencode", "effect": "deny" }
     ]
-  },
-  "providers": {
-    "fireworks-work": {
-      "name": "Fireworks AI (work)",
-      "canonical": "fireworks-ai",
-      "models": {
-        "accounts/fireworks/models/deepseek-v4p1-flash": {
-          "name": "DeepSeek V4.1 Flash"
-        },
-        "accounts/fireworks/models/glm-5p3-flash": {
-          "name": "GLM 5.3 Flash"
-        }
-      }
-    }
   }
 }
