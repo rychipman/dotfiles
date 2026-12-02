@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Thin shim for the downloaded kanopy-oidc binary.
+#
+# The real binary lives in downloaded-bins/ beside this script. That directory
+# is ignored by both Git and Stow, so the binary is never committed.
+set -euo pipefail
+
+here="$(cd -P "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+bin="$here/downloaded-bins/kanopy-oidc"
+
+if [ ! -x "$bin" ]; then
+  echo "kanopy-oidc: binary not found at $bin" >&2
+  echo "Download the release for darwin/$(uname -m) from:" >&2
+  echo "  https://github.com/kanopy-platform/kanopy-oidc/releases" >&2
+  echo "Place it at that path, then: chmod +x \"$bin\"" >&2
+  exit 127
+fi
+
+exec "$bin" "$@"
