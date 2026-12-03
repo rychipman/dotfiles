@@ -6,7 +6,7 @@
       "model": "ai-gateway-misc/fw-glm-5.3-flash"
     },
     "plan": {
-      "model": "ai-gateway-misc/fw-glm-5.3-flash"
+      "model": "ai-gateway-misc/fw-glm-5.3"
     }
   },
   "experimental": {
