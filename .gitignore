@@ -11,8 +11,53 @@ transmission/.config/transmission/resume
 transmission/.config/transmission/stats.json
 mongodb/bin/mongodb/evergreen
 bin/bin/downloaded-bins/
+
+# Third-party agent skills installed by the skills CLI (not vendored)
+agents/.agents/.skill-lock.json
 emacs/.emacs.d/var
 emacs/.emacs.d/etc
 emacs/.emacs.d/elpa
 alfred/Library/Application Support/Alfred/Alfred.alfredpreferences/preferences/local
 alfred/Library/Application Support/Alfred/Alfred.alfredpreferences/remote
+
+ # Matt Pocock skills installed by the skills CLI (not vendored)
+agents/.agents/skills/ask-matt/
+agents/.agents/skills/chief-of-staff/
+agents/.agents/skills/claude-handoff/
+agents/.agents/skills/code-review/
+agents/.agents/skills/codebase-design/
+agents/.agents/skills/diagnosing-bugs/
+agents/.agents/skills/domain-modeling/
+agents/.agents/skills/git-guardrails-claude-code/
+agents/.agents/skills/grill-me/
+agents/.agents/skills/grill-with-docs/
+agents/.agents/skills/grilling/
+agents/.agents/skills/handoff/
+agents/.agents/skills/implement/
+agents/.agents/skills/implement-spec/
+agents/.agents/skills/improve-codebase-architecture/
+agents/.agents/skills/loop-me/
+agents/.agents/skills/migrate-to-shoehorn/
+agents/.agents/skills/perfect-docs/
+agents/.agents/skills/pr/
+agents/.agents/skills/prototype/
+agents/.agents/skills/research/
+agents/.agents/skills/retro/
+agents/.agents/skills/scaffold-exercises/
+agents/.agents/skills/setup-matt-pocock-skills/
+agents/.agents/skills/setup-pre-commit/
+agents/.agents/skills/setup-ts-deep-modules/
+agents/.agents/skills/software-factory/
+agents/.agents/skills/tdd/
+agents/.agents/skills/teach/
+agents/.agents/skills/to-questionnaire/
+agents/.agents/skills/to-spec/
+agents/.agents/skills/to-tickets/
+agents/.agents/skills/triage/
+agents/.agents/skills/wait-what/
+agents/.agents/skills/wayfinder/
+agents/.agents/skills/wizard/
+agents/.agents/skills/writing-beats/
+agents/.agents/skills/writing-for-agents/
+agents/.agents/skills/writing-fragments/
+agents/.agents/skills/writing-shape/
