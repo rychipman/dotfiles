@@ -6,6 +6,9 @@
   "session": {
     "sidebar": "hide"
   },
+  "keybinds": {
+    "model.cycle_favorite": "ctrl+f"
+  },
   "tabs": {
     "mode": "off"
   }
